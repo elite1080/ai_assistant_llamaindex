@@ -1,0 +1,14 @@
+[
+    {
+      "name": "MacBook Air M3",
+      "category": "Laptop",
+      "price": 1199,
+      "description": "Lightweight laptop ideal for developers"
+    },
+    {
+      "name": "Dell XPS 15",
+      "category": "Laptop",
+      "price": 1399,
+      "description": "Powerful laptop for creators and developers"
+    }
+  ]
